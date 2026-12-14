@@ -8,7 +8,7 @@ test('adds positive numbers', () => {
 
 test('adds negative numbers', () => {
     assert.equal(add(-2, 1), -1);
-    assert,equal(add(-5, -3), -8);
+    assert.equal(add(-5, -3), -8);
 });
 
 test('subtracts positive and negative numbers', () => {
